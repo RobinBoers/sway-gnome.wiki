@@ -1,9 +1,37 @@
+## Install on Arch Linux
+
+There is an PKGBUILD available on [RobinBoers/sway-gnome](https://github.com/RobinBoers/sway-gnome).
+
+    git clone https://github.com/RobinBoers/sway-gnome.git
+    cd gnome-sway
+    makepkg -is
 
 ## Install on Ubuntu 19.10
 
+> Warning:  
+> These instructions are outdated, and since I'm not on Ubuntu, I won't be checking or updating them.
+
+### Dependencies
+
+You need to manually install these dependencies first:
+
+-   brightnessctl - support keybindings for screen brightness control
+-   network-manager-gnome - Network Manager control applet
+-   pulseaudio-utils - support keybindings for volume control
+-   playerctl - support binding media keys
+-   xdg-desktop-portal - desktop integration for Flatpak and Snap
+-   swayidle - for idle management
+-   swaylock - for screen lock
+-   policykit-1-gnome - privilege management
+-   mako - lightweight Wayland
+-   [kanshi](https://github.com/emersion/kanshi) - Dynamic display configuration for Wayland
+-   gnome-keyring - manage SSH keys, PKCS11 and other secrets
+-   gnome-session-bin - the gnome session binary itself
+-   gnome-settings-daemon-common - provides GNOME settings services.
+
 For now you have to install dependencies manually: 
 
-    sudo apt install brightnessctl network-manager-gnome pulseaudio-utils playerctl xdg-desktop-portal swayidle swaylock redshift policykit-1-gnome mako kanshi gnome-keyring gnome-session-bin gnome-settings-daemon-common
+    sudo apt install brightnessctl network-manager-gnome pulseaudio-utils playerctl xdg-desktop-portal swayidle swaylock policykit-1-gnome mako kanshi gnome-keyring gnome-session-bin gnome-settings-daemon-common
 
 `mako` and `kanshi` are in the process of being packaged for Debian and will make their way to Ubuntu. Until then you can download the source of the Debian mako package repo for it and install it yourself.
 
@@ -28,12 +56,10 @@ Kanshi can be installed on Ubuntu in a similar way, but the packaging details ar
 
 (If you are looking for other sway-related packages that are not yet available for Debian or Ubuntu, you might also check there for other packages there that may be installable the same way: https://salsa.debian.org/swaywm-team )
 
-From there you can clone this repo and then copy the contents of `systemd/user` to `$HOME/.config/systemd/user `and adjust them for your personal needs.
+### Installing
 
-    git clone https://github.com/Drakulix/sway-gnome.git
+From there you can clone this repo and then install:
+
+    git clone https://github.com/RobinBoers/sway-gnome.git
     cd gnome-sway
     sudo make install
-
-## Install on Arch Linux
-
-There is an PKGBUILD available on the pkgbuild branch of [RobinBoers/sway-gnome](https://github.com/RobinBoers/sway-gnome).
