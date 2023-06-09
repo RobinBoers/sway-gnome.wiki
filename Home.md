@@ -1,1 +1,1 @@
-Welcome to the sway-gnome wiki!
+Are you looking for the [Installation instructions](https://github.com/RobinBoers/sway-gnome/wiki/Installation)?
